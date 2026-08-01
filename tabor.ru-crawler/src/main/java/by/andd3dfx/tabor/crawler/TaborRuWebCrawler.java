@@ -31,6 +31,8 @@ public class TaborRuWebCrawler extends WebCrawler<ProfileData> {
     public static final int COUNTRY_ID = 248;
     /** Profiles with weight above this (kg) are excluded when weight is present. */
     public static final int MAX_WEIGHT_KG = 80;
+    /** «Цель знакомства» must contain this (case-insensitive). */
+    public static final String REQUIRED_PURPOSE_SUBSTRING = "создание семьи";
     /** «Дети» values that exclude a profile after the detail page is parsed. */
     public static final Set<String> EXCLUDED_CHILDREN = Set.of(
             "есть, живем вместе",
@@ -347,6 +349,13 @@ public class TaborRuWebCrawler extends WebCrawler<ProfileData> {
         Integer weightKg = parseAge(profile.getWeight());
         if (weightKg != null && weightKg > MAX_WEIGHT_KG) {
             return "weight is too high (max " + MAX_WEIGHT_KG + " кг)";
+        }
+        String purpose = StringUtils.trimToNull(profile.getPurpose());
+        if (purpose == null
+                || !purpose.toLowerCase().contains(REQUIRED_PURPOSE_SUBSTRING.toLowerCase())) {
+            return purpose == null
+                    ? "purpose missing (need «" + REQUIRED_PURPOSE_SUBSTRING + "»)"
+                    : "purpose without «" + REQUIRED_PURPOSE_SUBSTRING + "» (" + purpose + ")";
         }
         String maritalStatus = StringUtils.trimToNull(profile.getMaritalStatus());
         if (maritalStatus != null) {

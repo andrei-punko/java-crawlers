@@ -53,7 +53,7 @@ public class TaborRuWebCrawlerTest {
         assertThat(profile.getCity()).isEqualTo("Минск");
         assertThat(profile.getPhotoUrl()).contains("800x600.jpg");
         assertThat(profile.getStatusText()).isEqualTo("Привет всем");
-        assertThat(profile.getPurpose()).isEqualTo("любовь и отношения");
+        assertThat(profile.getPurpose()).isEqualTo("любовь и отношения, создание семьи");
         assertThat(profile.getImportantInPartner()).isEqualTo("ум");
         assertThat(profile.getLifePriorities()).isEqualTo("семья и карьера");
         assertThat(profile.getCharacterTraits()).isEqualTo("спокойная, целеустремленная");
@@ -121,96 +121,60 @@ public class TaborRuWebCrawlerTest {
     @Test
     public void matchesSearchCriteria() {
         var crawler = new TaborRuWebCrawler();
+        assertThat(crawler.matchesSearchCriteria(okProfile().build())).isTrue();
+        assertThat(crawler.matchesSearchCriteria(okProfile()
+                .age(null)
+                .purpose("любовь и отношения, создание семьи")
+                .build())).isTrue();
+        assertThat(crawler.matchesSearchCriteria(okProfile().children("нет").build())).isTrue();
+        assertThat(crawler.matchesSearchCriteria(okProfile()
+                .purpose("любовь и отношения")
+                .build())).isFalse();
         assertThat(crawler.matchesSearchCriteria(ProfileData.builder()
                 .age(30).city("Минск")
-                .photoUrl("https://p7.tabor.ru/photos/x.jpg").build())).isTrue();
-        assertThat(crawler.matchesSearchCriteria(ProfileData.builder()
-                .city("Минск")
-                .photoUrl("https://p7.tabor.ru/photos/x.jpg").build())).isTrue();
-        assertThat(crawler.matchesSearchCriteria(ProfileData.builder()
-                .age(30).city("Минск").children("нет")
-                .photoUrl("https://p7.tabor.ru/photos/x.jpg").build())).isTrue();
-        assertThat(crawler.matchesSearchCriteria(ProfileData.builder()
-                .age(30).city("Минск").children("есть, живем порознь")
                 .photoUrl("https://p7.tabor.ru/photos/x.jpg").build())).isFalse();
-        assertThat(crawler.matchesSearchCriteria(ProfileData.builder()
-                .age(30).city("Минск").children("есть, живем вместе")
-                .photoUrl("https://p7.tabor.ru/photos/x.jpg").build())).isFalse();
-        assertThat(crawler.matchesSearchCriteria(ProfileData.builder()
-                .age(30).city("Минск").children("нет, и не хочу")
-                .photoUrl("https://p7.tabor.ru/photos/x.jpg").build())).isFalse();
-        assertThat(crawler.matchesSearchCriteria(ProfileData.builder()
-                .age(30).city("Минск").smoking("курю")
-                .photoUrl("https://p7.tabor.ru/photos/x.jpg").build())).isFalse();
-        assertThat(crawler.matchesSearchCriteria(ProfileData.builder()
-                .age(30).city("Минск").alcohol("люблю выпить")
-                .photoUrl("https://p7.tabor.ru/photos/x.jpg").build())).isFalse();
-        assertThat(crawler.matchesSearchCriteria(ProfileData.builder()
-                .age(30).city("Минск").materialSupport("ищу спонсора")
-                .photoUrl("https://p7.tabor.ru/photos/x.jpg").build())).isFalse();
-        assertThat(crawler.matchesSearchCriteria(ProfileData.builder()
-                .age(30).city("Минск").maritalStatus("замужем")
-                .photoUrl("https://p7.tabor.ru/photos/x.jpg").build())).isFalse();
-        assertThat(crawler.matchesSearchCriteria(ProfileData.builder()
-                .age(30).city("Минск").maritalStatus("не замужем")
-                .photoUrl("https://p7.tabor.ru/photos/x.jpg").build())).isTrue();
-        assertThat(crawler.matchesSearchCriteria(ProfileData.builder()
-                .age(30).city("Минск").weight("80 кг.")
-                .photoUrl("https://p7.tabor.ru/photos/x.jpg").build())).isTrue();
-        assertThat(crawler.matchesSearchCriteria(ProfileData.builder()
-                .age(30).city("Минск").weight("81 кг.")
-                .photoUrl("https://p7.tabor.ru/photos/x.jpg").build())).isFalse();
-        assertThat(crawler.matchesSearchCriteria(ProfileData.builder()
-                .age(30).city("Минск").smoking("не курю")
-                .photoUrl("https://p7.tabor.ru/photos/x.jpg").build())).isTrue();
-        assertThat(crawler.rejectionReason(ProfileData.builder()
-                .age(30).city("Минск").smoking("курю")
-                .photoUrl("https://p7.tabor.ru/photos/x.jpg").build()))
+        assertThat(crawler.matchesSearchCriteria(okProfile().children("есть, живем порознь").build())).isFalse();
+        assertThat(crawler.matchesSearchCriteria(okProfile().children("есть, живем вместе").build())).isFalse();
+        assertThat(crawler.matchesSearchCriteria(okProfile().children("нет, и не хочу").build())).isFalse();
+        assertThat(crawler.matchesSearchCriteria(okProfile().smoking("курю").build())).isFalse();
+        assertThat(crawler.matchesSearchCriteria(okProfile().alcohol("люблю выпить").build())).isFalse();
+        assertThat(crawler.matchesSearchCriteria(okProfile().materialSupport("ищу спонсора").build())).isFalse();
+        assertThat(crawler.matchesSearchCriteria(okProfile().maritalStatus("замужем").build())).isFalse();
+        assertThat(crawler.matchesSearchCriteria(okProfile().maritalStatus("не замужем").build())).isTrue();
+        assertThat(crawler.matchesSearchCriteria(okProfile().weight("80 кг.").build())).isTrue();
+        assertThat(crawler.matchesSearchCriteria(okProfile().weight("81 кг.").build())).isFalse();
+        assertThat(crawler.matchesSearchCriteria(okProfile().smoking("не курю").build())).isTrue();
+        assertThat(crawler.rejectionReason(okProfile().smoking("курю").build()))
                 .isEqualTo("smoking: курю");
-        assertThat(crawler.rejectionReason(ProfileData.builder()
-                .age(30).city("Минск").children("есть, живем вместе")
-                .photoUrl("https://p7.tabor.ru/photos/x.jpg").build()))
+        assertThat(crawler.rejectionReason(okProfile().children("есть, живем вместе").build()))
                 .isEqualTo("children: есть, живем вместе");
-        assertThat(crawler.rejectionReason(ProfileData.builder()
-                .age(30).city("Минск").alcohol("люблю выпить")
-                .photoUrl("https://p7.tabor.ru/photos/x.jpg").build()))
+        assertThat(crawler.rejectionReason(okProfile().alcohol("люблю выпить").build()))
                 .isEqualTo("alcohol: люблю выпить");
-        assertThat(crawler.rejectionReason(ProfileData.builder()
-                .age(30).city("Минск").materialSupport("ищу спонсора")
-                .photoUrl("https://p7.tabor.ru/photos/x.jpg").build()))
+        assertThat(crawler.rejectionReason(okProfile().materialSupport("ищу спонсора").build()))
                 .isEqualTo("materialSupport: ищу спонсора");
-        assertThat(crawler.rejectionReason(ProfileData.builder()
-                .age(30).city("Минск").maritalStatus("замужем")
-                .photoUrl("https://p7.tabor.ru/photos/x.jpg").build()))
+        assertThat(crawler.rejectionReason(okProfile().maritalStatus("замужем").build()))
                 .isEqualTo("maritalStatus: замужем");
-        assertThat(crawler.rejectionReason(ProfileData.builder()
-                .age(30).city("Минск").education("среднее")
-                .photoUrl("https://p7.tabor.ru/photos/x.jpg").build()))
+        assertThat(crawler.rejectionReason(okProfile().education("среднее").build()))
                 .isEqualTo("education: среднее");
-        assertThat(crawler.rejectionReason(ProfileData.builder()
-                .age(30).city("Минск").weight("85 кг.")
-                .photoUrl("https://p7.tabor.ru/photos/x.jpg").build()))
+        assertThat(crawler.rejectionReason(okProfile().weight("85 кг.").build()))
                 .isEqualTo("weight is too high (max 80 кг)");
-        assertThat(crawler.matchesSearchCriteria(ProfileData.builder()
-                .age(30).city("Минск").education("среднее")
-                .photoUrl("https://p7.tabor.ru/photos/x.jpg").build())).isFalse();
-        assertThat(crawler.matchesSearchCriteria(ProfileData.builder()
-                .age(30).city("Минск").education("высшее")
-                .photoUrl("https://p7.tabor.ru/photos/x.jpg").build())).isTrue();
-        assertThat(crawler.matchesSearchCriteria(ProfileData.builder()
-                .age(24).city("Минск")
-                .photoUrl("https://p7.tabor.ru/photos/x.jpg").build())).isFalse();
-        assertThat(crawler.matchesSearchCriteria(ProfileData.builder()
-                .age(30).city("Гродно")
-                .photoUrl("https://p7.tabor.ru/photos/x.jpg").build())).isFalse();
-        assertThat(crawler.matchesSearchCriteria(ProfileData.builder()
-                .age(30).city("Минск").build())).isFalse();
-        assertThat(crawler.matchesSearchCriteria(ProfileData.builder()
-                .age(46).city("Минск")
-                .photoUrl("https://p7.tabor.ru/photos/x.jpg").build())).isFalse();
-        assertThat(new TaborRuWebCrawler(30, 35).matchesSearchCriteria(ProfileData.builder()
-                .age(28).city("Минск")
-                .photoUrl("https://p7.tabor.ru/photos/x.jpg").build())).isFalse();
+        assertThat(crawler.rejectionReason(okProfile().purpose("дружба и общение").build()))
+                .isEqualTo("purpose without «создание семьи» (дружба и общение)");
+        assertThat(crawler.matchesSearchCriteria(okProfile().education("среднее").build())).isFalse();
+        assertThat(crawler.matchesSearchCriteria(okProfile().education("высшее").build())).isTrue();
+        assertThat(crawler.matchesSearchCriteria(okProfile().age(24).build())).isFalse();
+        assertThat(crawler.matchesSearchCriteria(okProfile().city("Гродно").build())).isFalse();
+        assertThat(crawler.matchesSearchCriteria(okProfile().photoUrl(null).build())).isFalse();
+        assertThat(crawler.matchesSearchCriteria(okProfile().age(46).build())).isFalse();
+        assertThat(new TaborRuWebCrawler(30, 35).matchesSearchCriteria(okProfile().age(28).build())).isFalse();
+    }
+
+    private static ProfileData.ProfileDataBuilder okProfile() {
+        return ProfileData.builder()
+                .age(30)
+                .city("Минск")
+                .purpose("создание семьи")
+                .photoUrl("https://p7.tabor.ru/photos/x.jpg");
     }
 
     @Test
@@ -334,7 +298,7 @@ public class TaborRuWebCrawlerTest {
                 <li class="about__list__item">Ищу <strong>мужчину</strong> от 30 до 40 лет</li>
                 <li class="about__list__item">
                   <span class="about__list__term">Цель знакомства:</span>
-                  <span class="about__list__desc">любовь и отношения</span>
+                  <span class="about__list__desc">любовь и отношения, создание семьи</span>
                 </li>
                 <li class="about__list__item">
                   <span class="about__list__term">Важное в партнере:</span>
