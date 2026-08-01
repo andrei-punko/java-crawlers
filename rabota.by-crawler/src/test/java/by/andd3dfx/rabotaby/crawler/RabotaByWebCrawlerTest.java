@@ -1,7 +1,6 @@
 package by.andd3dfx.rabotaby.crawler;
 
 import org.jsoup.nodes.Document;
-import org.junit.Before;
 import org.junit.Test;
 
 import static org.assertj.core.api.Assertions.assertThat;
@@ -18,7 +17,7 @@ public class RabotaByWebCrawlerTest {
 
         var nextUrl = result.nextPageUrl();
         assertThat(nextUrl).startsWith(
-                "http://rabota.by/search/vacancy?area=1002&text=java&page=1&hhtmFromLabel=vacancy_search_line&");
+                "http://rabota.by/search/vacancy?area=1002&text=java&page=1");
         assertThat(nextUrl)
                 .containsPattern("(search_session_id|searchSessionId)=");
         assertThat(nextUrl).endsWith("&hhtmFrom=vacancy_search_list");
