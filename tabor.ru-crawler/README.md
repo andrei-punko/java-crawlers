@@ -79,7 +79,7 @@ mvn -pl tabor.ru-crawler -am package
 
 ```bat
 cd tabor.ru-crawler
-run-search.bat
+01-run-search.bat
 ```
 
 По сути:
@@ -95,12 +95,12 @@ java -jar target/tabor.ru-crawler-1.0-SNAPSHOT-jar-with-dependencies.jar profile
 
 ```bat
 cd tabor.ru-crawler
-run-dashboard.bat
+02-run-dashboard.bat
 ```
 
 Откроется http://localhost:8080  
 
-Остановка: Ctrl+C в консоли дашборда или `stop-dashboard.bat`.  
+Остановка: Ctrl+C в консоли дашборда или `03-stop-dashboard.bat`.  
 Пока дашборд запущен, fat-jar занят — `mvn clean` может не удалить `target/…jar`.
 
 Возможности UI:

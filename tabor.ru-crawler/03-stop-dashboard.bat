@@ -16,7 +16,7 @@ for /f "tokens=5" %%P in ('netstat -ano ^| findstr ":%PORT%" ^| findstr "LISTENI
       set "FAILED=1"
       echo.
       echo Access denied / failed to kill PID %%P.
-      echo Close the console where run-dashboard.bat is running ^(Ctrl+C^),
+      echo Close the console where 02-run-dashboard.bat is running ^(Ctrl+C^),
       echo or end that process from Task Manager.
       echo Do NOT kill all java.exe — Cursor Java Language Server will restart itself.
     ) else (

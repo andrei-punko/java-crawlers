@@ -38,6 +38,6 @@ if errorlevel 1 (
   echo.
   echo Dashboard failed to start. Often port 8080 is already busy.
   echo Check: netstat -ano ^| findstr :8080
-  echo Or run: stop-dashboard.bat
+  echo Or run: 03-stop-dashboard.bat
   pause
 )
