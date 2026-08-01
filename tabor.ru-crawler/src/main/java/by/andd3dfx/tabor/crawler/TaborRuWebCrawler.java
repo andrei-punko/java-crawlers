@@ -40,7 +40,7 @@ public class TaborRuWebCrawler extends WebCrawler<ProfileData> {
             "нет, и не хочу"
     );
     /** «Отношение к курению» values that exclude a profile. */
-    public static final Set<String> EXCLUDED_SMOKING = Set.of("курю");
+    public static final Set<String> EXCLUDED_SMOKING = Set.of("курю", "курю редко");
     /** «Семейное положение» values that exclude a profile. */
     public static final Set<String> EXCLUDED_MARITAL_STATUS = Set.of("замужем");
     /** «Образование» values that exclude a profile. */

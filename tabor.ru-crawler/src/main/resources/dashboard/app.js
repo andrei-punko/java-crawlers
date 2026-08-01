@@ -1,8 +1,4 @@
 const FIELD_LABELS = [
-  ["id", "ID"],
-  ["city", "Город"],
-  ["url", "URL"],
-  ["photoUrl", "photoUrl"],
   ["statusText", "Статус"],
   ["lookingFor", "Ищу"],
   ["purpose", "Цель"],
@@ -24,7 +20,6 @@ const FIELD_LABELS = [
   ["housing", "Жильё"],
   ["materialStatus", "Материальное положение"],
   ["materialSupport", "Материальная поддержка"],
-  ["smoking", "Курение"],
   ["alcohol", "Алкоголь"],
   ["aboutText", "О себе"],
 ];

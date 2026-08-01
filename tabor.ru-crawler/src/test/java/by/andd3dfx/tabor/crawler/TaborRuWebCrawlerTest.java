@@ -137,6 +137,7 @@ public class TaborRuWebCrawlerTest {
         assertThat(crawler.matchesSearchCriteria(okProfile().children("есть, живем вместе").build())).isFalse();
         assertThat(crawler.matchesSearchCriteria(okProfile().children("нет, и не хочу").build())).isFalse();
         assertThat(crawler.matchesSearchCriteria(okProfile().smoking("курю").build())).isFalse();
+        assertThat(crawler.matchesSearchCriteria(okProfile().smoking("курю редко").build())).isFalse();
         assertThat(crawler.matchesSearchCriteria(okProfile().alcohol("люблю выпить").build())).isFalse();
         assertThat(crawler.matchesSearchCriteria(okProfile().materialSupport("ищу спонсора").build())).isFalse();
         assertThat(crawler.matchesSearchCriteria(okProfile().maritalStatus("замужем").build())).isFalse();
@@ -146,6 +147,8 @@ public class TaborRuWebCrawlerTest {
         assertThat(crawler.matchesSearchCriteria(okProfile().smoking("не курю").build())).isTrue();
         assertThat(crawler.rejectionReason(okProfile().smoking("курю").build()))
                 .isEqualTo("smoking: курю");
+        assertThat(crawler.rejectionReason(okProfile().smoking("курю редко").build()))
+                .isEqualTo("smoking: курю редко");
         assertThat(crawler.rejectionReason(okProfile().children("есть, живем вместе").build()))
                 .isEqualTo("children: есть, живем вместе");
         assertThat(crawler.rejectionReason(okProfile().alcohol("люблю выпить").build()))
