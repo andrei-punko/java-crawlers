@@ -1,22 +1,7 @@
 [ {
-  "name" : "AMD A10-8770 Pro",
-  "url" : "https://catalog.onliner.by/cpu/amd/a108770pro",
-  "price" : "157.60",
-  "description" : "2016 г, Carrizo, сокет AM4, 4 ядра, 4 потока, частота 3.8/3.5 ГГц, кэш 2 МБ + , техпроцесс 28 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
-  "coreCount" : 4,
-  "threadCount" : 4,
-  "maxFrequencyGHz" : 3.8
-}, {
-  "name" : "AMD A10-9700",
-  "url" : "https://catalog.onliner.by/cpu/amd/ad9700agm44ab",
-  "price" : "410.74",
-  "description" : "2016 г, Bristol Ridge, сокет AM4, частота 3.8/3.5 ГГц, кэш 2 МБ + , техпроцесс 28 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
-  "coreCount" : 4,
-  "maxFrequencyGHz" : 3.8
-}, {
   "name" : "AMD A10-9700 Pro",
   "url" : "https://catalog.onliner.by/cpu/amd/a109700pro",
-  "price" : "459.27",
+  "price" : "406.87",
   "description" : "2016 г, Bristol Ridge, сокет AM4, 4 ядра, 4 потока, частота 3.8/3.5 ГГц, кэш 2 МБ + , техпроцесс 28 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
   "coreCount" : 4,
   "threadCount" : 4,
@@ -24,21 +9,29 @@
 }, {
   "name" : "AMD A6-9500",
   "url" : "https://catalog.onliner.by/cpu/amd/a69500",
-  "price" : "21.61",
-  "description" : "2017 г, Bristol Ridge, сокет AM4, частота 3.8/3.5 ГГц, кэш 1 МБ + , техпроцесс 28 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
+  "price" : "18.00",
+  "description" : "2016 г, Bristol Ridge, сокет AM4, частота 3.8/3.5 ГГц, кэш 1 МБ + , техпроцесс 28 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
   "coreCount" : 2,
   "maxFrequencyGHz" : 3.8
 }, {
   "name" : "AMD A6-9500E",
   "url" : "https://catalog.onliner.by/cpu/amd/ad9500ahm23ab",
-  "price" : "229.24",
+  "price" : "228.06",
   "description" : "2016 г, Bristol Ridge, сокет AM4, частота 3.4/3 ГГц, кэш 1 МБ + , техпроцесс 28 нм, поддержка DDR4, TDP 35W, OEM (без коробки, без кулера)",
   "coreCount" : 2,
   "maxFrequencyGHz" : 3.4
 }, {
+  "name" : "AMD Athlon 200GE",
+  "url" : "https://catalog.onliner.by/cpu/amd/yd200gc6m2ofb",
+  "price" : "162.38",
+  "description" : "2018 г, Raven Ridge (Zen), сокет AM4, 2 ядра, 4 потока, частота 3.2 ГГц, кэш 1 МБ + 4 МБ, техпроцесс 14 нм, поддержка DDR4, TDP 35W, OEM (без коробки, без кулера)",
+  "coreCount" : 2,
+  "threadCount" : 4,
+  "maxFrequencyGHz" : 3.2
+}, {
   "name" : "AMD Athlon 3000G",
   "url" : "https://catalog.onliner.by/cpu/amd/athlon3000g",
-  "price" : "131.11",
+  "price" : "103.88",
   "description" : "2019 г, Picasso (Zen 2), сокет AM4, 2 ядра, 4 потока, частота 3.5 ГГц, кэш 1 МБ + 4 МБ, техпроцесс 14 нм, поддержка DDR4, TDP 35W, OEM (без коробки, без кулера)",
   "coreCount" : 2,
   "threadCount" : 4,
@@ -46,7 +39,7 @@
 }, {
   "name" : "AMD Athlon 3000G (BOX)",
   "url" : "https://catalog.onliner.by/cpu/amd/yd3000c6fhbox",
-  "price" : "475.50",
+  "price" : "553.00",
   "description" : "2019 г, Picasso (Zen 2), сокет AM4, 2 ядра, 4 потока, частота 3.5 ГГц, кэш 1 МБ + 4 МБ, техпроцесс 14 нм, поддержка DDR4, TDP 35W, BOX (в цветной коробке, с кулером)",
   "coreCount" : 2,
   "threadCount" : 4,
@@ -54,7 +47,7 @@
 }, {
   "name" : "AMD Athlon 300GE",
   "url" : "https://catalog.onliner.by/cpu/amd/yd30gec6m2ofh",
-  "price" : "119.67",
+  "price" : "116.92",
   "description" : "2019 г, Picasso (Zen 2), сокет AM4, 2 ядра, 4 потока, частота 3.4 ГГц, кэш 1 МБ + 4 МБ, техпроцесс 14 нм, поддержка DDR4, TDP 35W, OEM (без коробки, без кулера)",
   "coreCount" : 2,
   "threadCount" : 4,
@@ -62,7 +55,7 @@
 }, {
   "name" : "AMD Athlon Pro 300GE",
   "url" : "https://catalog.onliner.by/cpu/amd/yd300bc6m2ofh",
-  "price" : "121.52",
+  "price" : "112.43",
   "description" : "2019 г, Picasso (Zen 2), сокет AM4, 2 ядра, 4 потока, частота 3.4 ГГц, кэш 1 МБ + 4 МБ, техпроцесс 12 нм, поддержка DDR4, TDP 35W, OEM (без коробки, без кулера)",
   "coreCount" : 2,
   "threadCount" : 4,
@@ -70,14 +63,14 @@
 }, {
   "name" : "AMD Athlon X4 950",
   "url" : "https://catalog.onliner.by/cpu/amd/ad950xagm44ab",
-  "price" : "80.01",
+  "price" : "68.44",
   "description" : "2017 г, Bristol Ridge, сокет AM4, частота 3.8/3.5 ГГц, кэш 2 МБ + , техпроцесс 28 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
   "coreCount" : 4,
   "maxFrequencyGHz" : 3.8
 }, {
   "name" : "AMD Athlon X4 970",
   "url" : "https://catalog.onliner.by/cpu/amd/ad970xaum44ab",
-  "price" : "20.44",
+  "price" : "27.37",
   "description" : "2017 г, Bristol Ridge, сокет AM4, 4 ядра, 4 потока, частота 4/3.8 ГГц, кэш 2 МБ + , техпроцесс 28 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
   "coreCount" : 4,
   "threadCount" : 4,
@@ -85,22 +78,22 @@
 }, {
   "name" : "AMD Pro A6-9500E",
   "url" : "https://catalog.onliner.by/cpu/amd/a69500e",
-  "price" : "60.29",
+  "price" : "54.72",
   "description" : "2016 г, Bristol Ridge, сокет AM4, частота 3.4/3 ГГц, кэш 1 МБ + , техпроцесс 28 нм, поддержка DDR4, TDP 35W, OEM (без коробки, без кулера)",
   "coreCount" : 2,
   "maxFrequencyGHz" : 3.4
 }, {
-  "name" : "AMD Ryzen 3 3100",
-  "url" : "https://catalog.onliner.by/cpu/amd/rzn33100",
-  "price" : "104.42",
-  "description" : "2020 г, Matisse (Zen 2), сокет AM4, 4 ядра, 8 потоков, частота 3.9/3.6 ГГц, кэш 2 МБ + 16 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
+  "name" : "AMD Ryzen 3 1200 AF",
+  "url" : "https://catalog.onliner.by/cpu/amd/ryzen31200af",
+  "price" : "508.00",
+  "description" : "2020 г, сокет AM4, 4 ядра, 4 потока, частота 3.4/3.1 ГГц, кэш 2 МБ + 8 МБ, техпроцесс 12 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
   "coreCount" : 4,
-  "threadCount" : 8,
-  "maxFrequencyGHz" : 3.9
+  "threadCount" : 4,
+  "maxFrequencyGHz" : 3.4
 }, {
   "name" : "AMD Ryzen 3 3200G",
   "url" : "https://catalog.onliner.by/cpu/amd/rzn33200g",
-  "price" : "169.27",
+  "price" : "156.25",
   "description" : "2019 г, Picasso (Zen 2), сокет AM4, 4 ядра, 4 потока, частота 4/3.6 ГГц, кэш 2 МБ + 4 МБ, техпроцесс 12 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
   "coreCount" : 4,
   "threadCount" : 4,
@@ -108,55 +101,47 @@
 }, {
   "name" : "AMD Ryzen 3 3200G (BOX)",
   "url" : "https://catalog.onliner.by/cpu/amd/rzn33200gb",
-  "price" : "486.40",
+  "price" : "581.00",
   "description" : "2019 г, Picasso (Zen 2), сокет AM4, 4 ядра, 4 потока, частота 4/3.6 ГГц, кэш 2 МБ + 4 МБ, техпроцесс 12 нм, поддержка DDR4, TDP 65W, BOX (в цветной коробке, с кулером)",
   "coreCount" : 4,
   "threadCount" : 4,
   "maxFrequencyGHz" : 4.0
 }, {
-  "name" : "AMD Ryzen 3 3200G (MultiPack)",
-  "url" : "https://catalog.onliner.by/cpu/amd/rzn33200gmpk",
-  "price" : "665.00",
-  "description" : "2019 г, Picasso (Zen 2), сокет AM4, 4 ядра, 4 потока, частота 4/3.6 ГГц, кэш 2 МБ + 4 МБ, техпроцесс 12 нм, поддержка DDR4, TDP 65W, Multipack (без коробки, с кулером)",
-  "coreCount" : 4,
-  "threadCount" : 4,
-  "maxFrequencyGHz" : 4.0
-}, {
-  "name" : "AMD Ryzen 3 4100",
-  "url" : "https://catalog.onliner.by/cpu/amd/100000000510",
-  "price" : "665.00",
-  "description" : "2022 г, Renoir (Zen 2), сокет AM4, 4 ядра, 8 потоков, частота 4/3.8 ГГц, кэш 2 МБ + 4 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
-  "coreCount" : 4,
-  "threadCount" : 8,
-  "maxFrequencyGHz" : 4.0
-}, {
   "name" : "AMD Ryzen 3 4100 (BOX)",
   "url" : "https://catalog.onliner.by/cpu/amd/100100000510box",
-  "price" : "466.20",
+  "price" : "537.00",
   "description" : "2022 г, Renoir (Zen 2), сокет AM4, 4 ядра, 8 потоков, частота 4/3.8 ГГц, кэш 2 МБ + 4 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, BOX (в цветной коробке, с кулером)",
-  "coreCount" : 4,
-  "threadCount" : 8,
-  "maxFrequencyGHz" : 4.0
-}, {
-  "name" : "AMD Ryzen 3 4300G (BOX)",
-  "url" : "https://catalog.onliner.by/cpu/amd/100100000144box",
-  "price" : "1091.00",
-  "description" : "2020 г, Renoir (Zen 2), сокет AM4, 4 ядра, 8 потоков, частота 4/3.8 ГГц, кэш 2 МБ + 4 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, BOX (в цветной коробке, без кулера)",
   "coreCount" : 4,
   "threadCount" : 8,
   "maxFrequencyGHz" : 4.0
 }, {
   "name" : "AMD Ryzen 3 4300GE",
   "url" : "https://catalog.onliner.by/cpu/amd/100000000151",
-  "price" : "664.00",
+  "price" : "707.00",
   "description" : "2020 г, Renoir (Zen 2), сокет AM4, 4 ядра, 8 потоков, частота 4/3.5 ГГц, кэш 2 МБ + 4 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 35W, OEM (без коробки, без кулера)",
   "coreCount" : 4,
   "threadCount" : 8,
   "maxFrequencyGHz" : 4.0
 }, {
+  "name" : "AMD Ryzen 3 Pro 2200G",
+  "url" : "https://catalog.onliner.by/cpu/amd/ryzen3pro2200g",
+  "price" : "193.73",
+  "description" : "2018 г, Raven Ridge (Zen), сокет AM4, 4 ядра, 4 потока, частота 3.7/3.5 ГГц, кэш 2 МБ + 4 МБ, техпроцесс 14 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
+  "coreCount" : 4,
+  "threadCount" : 4,
+  "maxFrequencyGHz" : 3.7
+}, {
+  "name" : "AMD Ryzen 3 Pro 2200G (Multipack)",
+  "url" : "https://catalog.onliner.by/cpu/amd/ryzen3pro2200gmp",
+  "price" : "160.47",
+  "description" : "2018 г, Raven Ridge (Zen), сокет AM4, 4 ядра, 4 потока, частота 3.7/3.5 ГГц, кэш 2 МБ + 4 МБ, техпроцесс 14 нм, поддержка DDR4, TDP 65W, Multipack (без коробки, с кулером)",
+  "coreCount" : 4,
+  "threadCount" : 4,
+  "maxFrequencyGHz" : 3.7
+}, {
   "name" : "AMD Ryzen 3 Pro 3200G",
   "url" : "https://catalog.onliner.by/cpu/amd/rzn3pro3200g",
-  "price" : "338.78",
+  "price" : "344.94",
   "description" : "2019 г, Picasso (Zen 2), сокет AM4, 4 ядра, 4 потока, частота 4/3.6 ГГц, кэш 2 МБ + 4 МБ, техпроцесс 12 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
   "coreCount" : 4,
   "threadCount" : 4,
@@ -164,7 +149,7 @@
 }, {
   "name" : "AMD Ryzen 3 PRO 4350G",
   "url" : "https://catalog.onliner.by/cpu/amd/rzn3pro4350g",
-  "price" : "320.76",
+  "price" : "330.00",
   "description" : "2020 г, Renoir (Zen 2), сокет AM4, 4 ядра, 8 потоков, частота 4/3.8 ГГц, кэш 2 МБ + 4 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
   "coreCount" : 4,
   "threadCount" : 8,
@@ -172,23 +157,39 @@
 }, {
   "name" : "AMD Ryzen 3 Pro 5350G",
   "url" : "https://catalog.onliner.by/cpu/amd/100000000256",
-  "price" : "571.00",
+  "price" : "459.52",
   "description" : "2021 г, Cezanne (Zen 3), сокет AM4, 4 ядра, 8 потоков, частота 4.2/4 ГГц, кэш 2 МБ + 8 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
   "coreCount" : 4,
   "threadCount" : 8,
   "maxFrequencyGHz" : 4.2
 }, {
-  "name" : "AMD Ryzen 3 Pro 5355G",
-  "url" : "https://catalog.onliner.by/cpu/amd/100000001749",
-  "price" : "591.14",
-  "description" : "2024 г, Cezanne (Zen 3), сокет AM4, 4 ядра, 8 потоков, частота 4.2/4 ГГц, кэш 2 МБ + 8 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
+  "name" : "AMD Ryzen 3 Pro 5350GE",
+  "url" : "https://catalog.onliner.by/cpu/amd/100000000259",
+  "price" : "489.37",
+  "description" : "2021 г, Cezanne (Zen 3), сокет AM4, 4 ядра, 8 потоков, частота 4.2/3.6 ГГц, кэш 2 МБ + 8 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 35W, OEM (без коробки, без кулера)",
   "coreCount" : 4,
   "threadCount" : 8,
   "maxFrequencyGHz" : 4.2
 }, {
+  "name" : "AMD Ryzen 5 2400G",
+  "url" : "https://catalog.onliner.by/cpu/amd/rzn52400g",
+  "price" : "186.22",
+  "description" : "2018 г, Raven Ridge (Zen), сокет AM4, 4 ядра, 8 потоков, частота 3.9/3.6 ГГц, кэш 2 МБ + 4 МБ, техпроцесс 14 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
+  "coreCount" : 4,
+  "threadCount" : 8,
+  "maxFrequencyGHz" : 3.9
+}, {
+  "name" : "AMD Ryzen 5 2600",
+  "url" : "https://catalog.onliner.by/cpu/amd/rzn52600",
+  "price" : "843.00",
+  "description" : "2018 г, Pinnacle Ridge (Zen+), сокет AM4, 6 ядер, 12 потоков, частота 3.9/3.4 ГГц, кэш 3 МБ + 16 МБ, техпроцесс 12 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
+  "coreCount" : 6,
+  "threadCount" : 12,
+  "maxFrequencyGHz" : 3.9
+}, {
   "name" : "AMD Ryzen 5 3400G",
   "url" : "https://catalog.onliner.by/cpu/amd/rzn53400g",
-  "price" : "241.41",
+  "price" : "245.55",
   "description" : "2019 г, Picasso (Zen 2), сокет AM4, 4 ядра, 8 потоков, частота 4.2/3.7 ГГц, кэш 2 МБ + 4 МБ, техпроцесс 12 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
   "coreCount" : 4,
   "threadCount" : 8,
@@ -196,7 +197,7 @@
 }, {
   "name" : "AMD Ryzen 5 3400G (BOX)",
   "url" : "https://catalog.onliner.by/cpu/amd/rzn53400gb",
-  "price" : "317.55",
+  "price" : "336.78",
   "description" : "2019 г, Picasso (Zen 2), сокет AM4, 4 ядра, 8 потоков, частота 4.2/3.7 ГГц, кэш 2 МБ + 4 МБ, техпроцесс 12 нм, поддержка DDR4, TDP 65W, BOX (в цветной коробке, с кулером)",
   "coreCount" : 4,
   "threadCount" : 8,
@@ -204,7 +205,7 @@
 }, {
   "name" : "AMD Ryzen 5 3400GE",
   "url" : "https://catalog.onliner.by/cpu/amd/rzn53400ge",
-  "price" : "356.78",
+  "price" : "323.50",
   "description" : "2019 г, Picasso (Zen 2), сокет AM4, 4 ядра, 8 потоков, частота 4/3.3 ГГц, кэш 2 МБ + 4 МБ, техпроцесс 12 нм, поддержка DDR4, TDP 35W, OEM (без коробки, без кулера)",
   "coreCount" : 4,
   "threadCount" : 8,
@@ -212,7 +213,7 @@
 }, {
   "name" : "AMD Ryzen 5 3500",
   "url" : "https://catalog.onliner.by/cpu/amd/rzn53500",
-  "price" : "352.60",
+  "price" : "360.00",
   "description" : "2019 г, Matisse (Zen 2), сокет AM4, 6 ядер, 6 потоков, частота 4.1/3.6 ГГц, кэш 16 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
   "coreCount" : 6,
   "threadCount" : 6,
@@ -220,7 +221,7 @@
 }, {
   "name" : "AMD Ryzen 5 3500X",
   "url" : "https://catalog.onliner.by/cpu/amd/rzn53500x",
-  "price" : "186.22",
+  "price" : "191.23",
   "description" : "2019 г, Matisse (Zen 2), сокет AM4, 6 ядер, 6 потоков, частота 4.1/3.6 ГГц, кэш 32 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
   "coreCount" : 6,
   "threadCount" : 6,
@@ -228,23 +229,15 @@
 }, {
   "name" : "AMD Ryzen 5 3600",
   "url" : "https://catalog.onliner.by/cpu/amd/rzn53600",
-  "price" : "262.52",
+  "price" : "284.94",
   "description" : "2019 г, Matisse (Zen 2), сокет AM4, 6 ядер, 12 потоков, частота 4.2/3.6 ГГц, кэш 3 МБ + 32 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
-  "coreCount" : 6,
-  "threadCount" : 12,
-  "maxFrequencyGHz" : 4.2
-}, {
-  "name" : "AMD Ryzen 5 3600 (BOX)",
-  "url" : "https://catalog.onliner.by/cpu/amd/100100000031box",
-  "price" : "729.00",
-  "description" : "2019 г, Matisse (Zen 2), сокет AM4, 6 ядер, 12 потоков, частота 4.2/3.6 ГГц, кэш 3 МБ + 32 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, BOX (в цветной коробке, с кулером)",
   "coreCount" : 6,
   "threadCount" : 12,
   "maxFrequencyGHz" : 4.2
 }, {
   "name" : "AMD Ryzen 5 4500",
   "url" : "https://catalog.onliner.by/cpu/amd/ryzen54500",
-  "price" : "244.86",
+  "price" : "240.77",
   "description" : "2022 г, Renoir (Zen 2), сокет AM4, 6 ядер, 12 потоков, частота 4.1/3.6 ГГц, кэш 3 МБ + 8 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
   "coreCount" : 6,
   "threadCount" : 12,
@@ -252,7 +245,7 @@
 }, {
   "name" : "AMD Ryzen 5 4500 (BOX)",
   "url" : "https://catalog.onliner.by/cpu/amd/ryzen54500box",
-  "price" : "551.40",
+  "price" : "634.00",
   "description" : "2022 г, Renoir (Zen 2), сокет AM4, 6 ядер, 12 потоков, частота 4.1/3.6 ГГц, кэш 3 МБ + 8 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, BOX (в цветной коробке, с кулером)",
   "coreCount" : 6,
   "threadCount" : 12,
@@ -260,7 +253,7 @@
 }, {
   "name" : "AMD Ryzen 5 4500 (Multipack)",
   "url" : "https://catalog.onliner.by/cpu/amd/100100000644mpk",
-  "price" : "670.00",
+  "price" : "960.00",
   "description" : "2022 г, Renoir (Zen 2), сокет AM4, 6 ядер, 12 потоков, частота 4.1/3.6 ГГц, кэш 3 МБ + 8 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, Multipack (без коробки, с кулером)",
   "coreCount" : 6,
   "threadCount" : 12,
@@ -268,7 +261,7 @@
 }, {
   "name" : "AMD Ryzen 5 5500",
   "url" : "https://catalog.onliner.by/cpu/amd/100000000457",
-  "price" : "254.87",
+  "price" : "257.00",
   "description" : "2022 г, Cezanne (Zen 3), сокет AM4, 6 ядер, 12 потоков, частота 4.2/3.6 ГГц, кэш 3 МБ + 16 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
   "coreCount" : 6,
   "threadCount" : 12,
@@ -276,23 +269,15 @@
 }, {
   "name" : "AMD Ryzen 5 5500 (BOX)",
   "url" : "https://catalog.onliner.by/cpu/amd/100100000457box",
-  "price" : "628.40",
+  "price" : "538.80",
   "description" : "2022 г, Cezanne (Zen 3), сокет AM4, 6 ядер, 12 потоков, частота 4.2/3.6 ГГц, кэш 3 МБ + 16 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, BOX (в цветной коробке, с кулером)",
-  "coreCount" : 6,
-  "threadCount" : 12,
-  "maxFrequencyGHz" : 4.2
-}, {
-  "name" : "AMD Ryzen 5 5500 (Multipack)",
-  "url" : "https://catalog.onliner.by/cpu/amd/100100000457mpk",
-  "price" : "691.00",
-  "description" : "2022 г, Cezanne (Zen 3), сокет AM4, 6 ядер, 12 потоков, частота 4.2/3.6 ГГц, кэш 3 МБ + 16 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, Multipack (без коробки, с кулером)",
   "coreCount" : 6,
   "threadCount" : 12,
   "maxFrequencyGHz" : 4.2
 }, {
   "name" : "AMD Ryzen 5 5500GT",
   "url" : "https://catalog.onliner.by/cpu/amd/rzn55500gt",
-  "price" : "456.80",
+  "price" : "444.97",
   "description" : "2024 г, Cezanne (Zen 3), сокет AM4, 6 ядер, 12 потоков, частота 4.4/3.6 ГГц, кэш 3 МБ + 16 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
   "coreCount" : 6,
   "threadCount" : 12,
@@ -300,7 +285,7 @@
 }, {
   "name" : "AMD Ryzen 5 5500GT (BOX)",
   "url" : "https://catalog.onliner.by/cpu/amd/rzn55500gtbox",
-  "price" : "966.00",
+  "price" : "932.00",
   "description" : "2024 г, Cezanne (Zen 3), сокет AM4, 6 ядер, 12 потоков, частота 4.4/3.6 ГГц, кэш 3 МБ + 16 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, BOX (в цветной коробке, с кулером)",
   "coreCount" : 6,
   "threadCount" : 12,
@@ -308,7 +293,7 @@
 }, {
   "name" : "AMD Ryzen 5 5500GT (Multipack)",
   "url" : "https://catalog.onliner.by/cpu/amd/rzn55500gtmpk",
-  "price" : "968.00",
+  "price" : "1057.18",
   "description" : "2024 г, Cezanne (Zen 3), сокет AM4, 6 ядер, 12 потоков, частота 4.4/3.6 ГГц, кэш 3 МБ + 16 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, Multipack (без коробки, с кулером)",
   "coreCount" : 6,
   "threadCount" : 12,
@@ -316,7 +301,7 @@
 }, {
   "name" : "AMD Ryzen 5 5500X3D",
   "url" : "https://catalog.onliner.by/cpu/amd/ar100000001504",
-  "price" : "832.38",
+  "price" : "645.90",
   "description" : "2025 г, Vermeer (Zen 3), сокет AM4, 6 ядер, 12 потоков, частота 4/3 ГГц, кэш 3 МБ + 96 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 105W, OEM (без коробки, без кулера)",
   "coreCount" : 6,
   "threadCount" : 12,
@@ -324,7 +309,7 @@
 }, {
   "name" : "AMD Ryzen 5 5600",
   "url" : "https://catalog.onliner.by/cpu/amd/ryzen55600",
-  "price" : "374.06",
+  "price" : "367.56",
   "description" : "2022 г, Vermeer (Zen 3), сокет AM4, 6 ядер, 12 потоков, частота 4.4/3.5 ГГц, кэш 3 МБ + 32 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
   "coreCount" : 6,
   "threadCount" : 12,
@@ -332,7 +317,7 @@
 }, {
   "name" : "AMD Ryzen 5 5600 (BOX)",
   "url" : "https://catalog.onliner.by/cpu/amd/ryzen55600box",
-  "price" : "659.36",
+  "price" : "816.60",
   "description" : "2022 г, Vermeer (Zen 3), сокет AM4, 6 ядер, 12 потоков, частота 4.4/3.5 ГГц, кэш 3 МБ + 32 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, BOX (в цветной коробке, с кулером)",
   "coreCount" : 6,
   "threadCount" : 12,
@@ -340,7 +325,7 @@
 }, {
   "name" : "AMD Ryzen 5 5600G",
   "url" : "https://catalog.onliner.by/cpu/amd/ryzen55600g",
-  "price" : "539.56",
+  "price" : "558.14",
   "description" : "2021 г, Cezanne (Zen 3), сокет AM4, 6 ядер, 12 потоков, частота 4.4/3.9 ГГц, кэш 3 МБ + 16 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
   "coreCount" : 6,
   "threadCount" : 12,
@@ -348,23 +333,15 @@
 }, {
   "name" : "AMD Ryzen 5 5600G (BOX)",
   "url" : "https://catalog.onliner.by/cpu/amd/ryzen55600gbox",
-  "price" : "646.08",
+  "price" : "878.40",
   "description" : "2021 г, Cezanne (Zen 3), сокет AM4, 6 ядер, 12 потоков, частота 4.4/3.9 ГГц, кэш 3 МБ + 16 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, BOX (в цветной коробке, с кулером)",
-  "coreCount" : 6,
-  "threadCount" : 12,
-  "maxFrequencyGHz" : 4.4
-}, {
-  "name" : "AMD Ryzen 5 5600G (Multipack)",
-  "url" : "https://catalog.onliner.by/cpu/amd/ryzen55600gmpk",
-  "price" : "1135.00",
-  "description" : "2021 г, Cezanne (Zen 3), сокет AM4, 6 ядер, 12 потоков, частота 4.4/3.9 ГГц, кэш 3 МБ + 16 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, Multipack (без коробки, с кулером)",
   "coreCount" : 6,
   "threadCount" : 12,
   "maxFrequencyGHz" : 4.4
 }, {
   "name" : "AMD Ryzen 5 5600GT",
   "url" : "https://catalog.onliner.by/cpu/amd/ryzen55600gt",
-  "price" : "463.80",
+  "price" : "454.97",
   "description" : "2024 г, Cezanne (Zen 3), сокет AM4, 6 ядер, 12 потоков, частота 4.6/3.6 ГГц, кэш 3 МБ + 16 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
   "coreCount" : 6,
   "threadCount" : 12,
@@ -372,7 +349,7 @@
 }, {
   "name" : "AMD Ryzen 5 5600GT (BOX)",
   "url" : "https://catalog.onliner.by/cpu/amd/ryzen55600gtbox",
-  "price" : "584.36",
+  "price" : "937.00",
   "description" : "2024 г, Cezanne (Zen 3), сокет AM4, 6 ядер, 12 потоков, частота 4.6/3.6 ГГц, кэш 3 МБ + 16 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, BOX (в цветной коробке, с кулером)",
   "coreCount" : 6,
   "threadCount" : 12,
@@ -380,7 +357,7 @@
 }, {
   "name" : "AMD Ryzen 5 5600T (BOX)",
   "url" : "https://catalog.onliner.by/cpu/amd/ryzen55600tb",
-  "price" : "932.00",
+  "price" : "2089.45",
   "description" : "2024 г, Vermeer (Zen 3), сокет AM4, 6 ядер, 12 потоков, частота 4.5/3.5 ГГц, кэш 3 МБ + 32 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, BOX (в цветной коробке, без кулера)",
   "coreCount" : 6,
   "threadCount" : 12,
@@ -388,7 +365,7 @@
 }, {
   "name" : "AMD Ryzen 5 5600X",
   "url" : "https://catalog.onliner.by/cpu/amd/rzn55600x",
-  "price" : "427.24",
+  "price" : "414.58",
   "description" : "2020 г, Vermeer (Zen 3), сокет AM4, 6 ядер, 12 потоков, частота 4.6/3.7 ГГц, кэш 3 МБ + 32 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
   "coreCount" : 6,
   "threadCount" : 12,
@@ -396,7 +373,7 @@
 }, {
   "name" : "AMD Ryzen 5 5600X (BOX)",
   "url" : "https://catalog.onliner.by/cpu/amd/rzn55600xb",
-  "price" : "920.00",
+  "price" : "1039.00",
   "description" : "2020 г, Vermeer (Zen 3), сокет AM4, 6 ядер, 12 потоков, частота 4.6/3.7 ГГц, кэш 3 МБ + 32 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, BOX (в цветной коробке, с кулером)",
   "coreCount" : 6,
   "threadCount" : 12,
@@ -404,7 +381,7 @@
 }, {
   "name" : "AMD Ryzen 5 5600XT",
   "url" : "https://catalog.onliner.by/cpu/amd/ryzen55600xt",
-  "price" : "1000.22",
+  "price" : "472.94",
   "description" : "2024 г, Vermeer (Zen 3), сокет AM4, 6 ядер, 12 потоков, частота 4.7/3.7 ГГц, кэш 3 МБ + 32 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
   "coreCount" : 6,
   "threadCount" : 12,
@@ -412,55 +389,55 @@
 }, {
   "name" : "AMD Ryzen 5 5600XT (BOX)",
   "url" : "https://catalog.onliner.by/cpu/amd/ryzen55600xtbox",
-  "price" : "893.00",
+  "price" : "862.00",
   "description" : "2024 г, Vermeer (Zen 3), сокет AM4, 6 ядер, 12 потоков, частота 4.7/3.7 ГГц, кэш 3 МБ + 32 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, BOX (в цветной коробке, без кулера)",
   "coreCount" : 6,
   "threadCount" : 12,
   "maxFrequencyGHz" : 4.7
 }, {
+  "name" : "AMD Ryzen 5 Pro 2400G",
+  "url" : "https://catalog.onliner.by/cpu/amd/rzn52400gpro",
+  "price" : "228.75",
+  "description" : "2018 г, Raven Ridge (Zen), сокет AM4, 4 ядра, 8 потоков, частота 3.9/3.6 ГГц, кэш 2 МБ + 4 МБ, техпроцесс 14 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
+  "coreCount" : 4,
+  "threadCount" : 8,
+  "maxFrequencyGHz" : 3.9
+}, {
   "name" : "AMD Ryzen 5 Pro 3600",
   "url" : "https://catalog.onliner.by/cpu/amd/rzn5pro3600",
-  "price" : "375.76",
+  "price" : "259.85",
   "description" : "2019 г, Matisse (Zen 2), сокет AM4, 6 ядер, 12 потоков, частота 4.2/3.6 ГГц, кэш 3 МБ + 32 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
-  "coreCount" : 6,
-  "threadCount" : 12,
-  "maxFrequencyGHz" : 4.2
-}, {
-  "name" : "AMD Ryzen 5 Pro 4655G",
-  "url" : "https://catalog.onliner.by/cpu/amd/100000001155",
-  "price" : "637.00",
-  "description" : "2022 г, Renoir (Zen 2), сокет AM4, 6 ядер, 12 потоков, частота 4.2/3.7 ГГц, кэш 3 МБ + 8 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
   "coreCount" : 6,
   "threadCount" : 12,
   "maxFrequencyGHz" : 4.2
 }, {
   "name" : "AMD Ryzen 5 Pro 5650G",
   "url" : "https://catalog.onliner.by/cpu/amd/100000000255",
-  "price" : "516.60",
+  "price" : "542.97",
   "description" : "2021 г, Cezanne (Zen 3), сокет AM4, 6 ядер, 12 потоков, частота 4.4/3.9 ГГц, кэш 3 МБ + 16 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
+  "coreCount" : 6,
+  "threadCount" : 12,
+  "maxFrequencyGHz" : 4.4
+}, {
+  "name" : "AMD Ryzen 5 Pro 5650GE",
+  "url" : "https://catalog.onliner.by/cpu/amd/ryzen55650g",
+  "price" : "708.44",
+  "description" : "2021 г, Cezanne (Zen 3), сокет AM4, 6 ядер, 12 потоков, частота 4.4/3.4 ГГц, кэш 3 МБ + 16 МБ, техпроцесс 7 нм, поддержка DDR4, OEM (без коробки, без кулера)",
   "coreCount" : 6,
   "threadCount" : 12,
   "maxFrequencyGHz" : 4.4
 }, {
   "name" : "AMD Ryzen 5 Pro 5655G",
   "url" : "https://catalog.onliner.by/cpu/amd/100000001513",
-  "price" : "503.60",
+  "price" : "532.90",
   "description" : "2024 г, Cezanne (Zen 3), сокет AM4, 6 ядер, 12 потоков, частота 4.4/3.9 ГГц, кэш 3 МБ + 16 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
   "coreCount" : 6,
   "threadCount" : 12,
   "maxFrequencyGHz" : 4.4
 }, {
-  "name" : "AMD Ryzen 7 1700X (WOF)",
-  "url" : "https://catalog.onliner.by/cpu/amd/ryzen71700xb",
-  "price" : "2335.60",
-  "description" : "2017 г, Summit Ridge (Zen), сокет AM4, 8 ядер, 16 потоков, частота 3.8/3.4 ГГц, кэш 4 МБ + 16 МБ, техпроцесс 14 нм, поддержка DDR4, TDP 95W, WOF (в коробке, без кулера)",
-  "coreCount" : 8,
-  "threadCount" : 16,
-  "maxFrequencyGHz" : 3.8
-}, {
   "name" : "AMD Ryzen 7 2700X",
   "url" : "https://catalog.onliner.by/cpu/amd/rzn72700x",
-  "price" : "1377.00",
+  "price" : "1350.60",
   "description" : "2018 г, Pinnacle Ridge (Zen+), сокет AM4, 8 ядер, 16 потоков, частота 4.3/3.7 ГГц, кэш 4 МБ + 16 МБ, техпроцесс 12 нм, поддержка DDR4, TDP 105W, OEM (без коробки, без кулера)",
   "coreCount" : 8,
   "threadCount" : 16,
@@ -468,7 +445,7 @@
 }, {
   "name" : "AMD Ryzen 7 3700X",
   "url" : "https://catalog.onliner.by/cpu/amd/rzn73700x",
-  "price" : "506.70",
+  "price" : "526.91",
   "description" : "2019 г, Matisse (Zen 2), сокет AM4, 8 ядер, 16 потоков, частота 4.4/3.6 ГГц, кэш 4 МБ + 32 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
   "coreCount" : 8,
   "threadCount" : 16,
@@ -476,7 +453,7 @@
 }, {
   "name" : "AMD Ryzen 7 3700X (BOX)",
   "url" : "https://catalog.onliner.by/cpu/amd/rzn73700xb",
-  "price" : "532.06",
+  "price" : "555.19",
   "description" : "2019 г, Matisse (Zen 2), сокет AM4, 8 ядер, 16 потоков, частота 4.4/3.6 ГГц, кэш 4 МБ + 32 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, BOX (в цветной коробке, с кулером)",
   "coreCount" : 8,
   "threadCount" : 16,
@@ -484,7 +461,7 @@
 }, {
   "name" : "AMD Ryzen 7 5700",
   "url" : "https://catalog.onliner.by/cpu/amd/ryzen75700",
-  "price" : "475.84",
+  "price" : "445.68",
   "description" : "2024 г, Cezanne (Zen 3), сокет AM4, 8 ядер, 16 потоков, частота 4.6/3.7 ГГц, кэш 4 МБ + 16 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
   "coreCount" : 8,
   "threadCount" : 16,
@@ -492,7 +469,7 @@
 }, {
   "name" : "AMD Ryzen 7 5700 (BOX)",
   "url" : "https://catalog.onliner.by/cpu/amd/ryzen75700box",
-  "price" : "937.00",
+  "price" : "928.85",
   "description" : "2024 г, Cezanne (Zen 3), сокет AM4, 8 ядер, 16 потоков, частота 4.6/3.7 ГГц, кэш 4 МБ + 16 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, BOX (в цветной коробке, без кулера)",
   "coreCount" : 8,
   "threadCount" : 16,
@@ -500,7 +477,7 @@
 }, {
   "name" : "AMD Ryzen 7 5700G",
   "url" : "https://catalog.onliner.by/cpu/amd/ryzen75700g",
-  "price" : "587.90",
+  "price" : "596.97",
   "description" : "2021 г, Cezanne (Zen 3), сокет AM4, 8 ядер, 16 потоков, частота 4.6/3.8 ГГц, кэш 4 МБ + 16 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
   "coreCount" : 8,
   "threadCount" : 16,
@@ -508,7 +485,7 @@
 }, {
   "name" : "AMD Ryzen 7 5700G (BOX)",
   "url" : "https://catalog.onliner.by/cpu/amd/ryzen75700gbox",
-  "price" : "1052.00",
+  "price" : "881.32",
   "description" : "2021 г, Cezanne (Zen 3), сокет AM4, 8 ядер, 16 потоков, частота 4.6/3.8 ГГц, кэш 4 МБ + 16 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, BOX (в цветной коробке, с кулером)",
   "coreCount" : 8,
   "threadCount" : 16,
@@ -516,7 +493,7 @@
 }, {
   "name" : "AMD Ryzen 7 5700G (Multipack)",
   "url" : "https://catalog.onliner.by/cpu/amd/ryzen75700gmpk",
-  "price" : "2002.00",
+  "price" : "1583.00",
   "description" : "2021 г, Cezanne (Zen 3), сокет AM4, 8 ядер, 16 потоков, частота 4.6/3.8 ГГц, кэш 4 МБ + 16 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, Multipack (без коробки, с кулером)",
   "coreCount" : 8,
   "threadCount" : 16,
@@ -524,7 +501,7 @@
 }, {
   "name" : "AMD Ryzen 7 5700X",
   "url" : "https://catalog.onliner.by/cpu/amd/100000000926",
-  "price" : "495.69",
+  "price" : "498.18",
   "description" : "2022 г, Vermeer (Zen 3), сокет AM4, 8 ядер, 16 потоков, частота 4.6/3.4 ГГц, кэш 4 МБ + 32 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
   "coreCount" : 8,
   "threadCount" : 16,
@@ -532,7 +509,7 @@
 }, {
   "name" : "AMD Ryzen 7 5700X (WOF)",
   "url" : "https://catalog.onliner.by/cpu/amd/100100000926wof",
-  "price" : "1045.00",
+  "price" : "1022.00",
   "description" : "2022 г, Vermeer (Zen 3), сокет AM4, 8 ядер, 16 потоков, частота 4.6/3.4 ГГц, кэш 4 МБ + 32 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, WOF (в коробке, без кулера)",
   "coreCount" : 8,
   "threadCount" : 16,
@@ -540,7 +517,7 @@
 }, {
   "name" : "AMD Ryzen 7 5800X",
   "url" : "https://catalog.onliner.by/cpu/amd/rzn75800x",
-  "price" : "826.85",
+  "price" : "801.53",
   "description" : "2020 г, Vermeer (Zen 3), сокет AM4, 8 ядер, 16 потоков, частота 4.7/3.8 ГГц, кэш 4 МБ + 32 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 105W, OEM (без коробки, без кулера)",
   "coreCount" : 8,
   "threadCount" : 16,
@@ -548,31 +525,55 @@
 }, {
   "name" : "AMD Ryzen 7 5800X (WOF)",
   "url" : "https://catalog.onliner.by/cpu/amd/rzn75800xb",
-  "price" : "1082.00",
+  "price" : "948.63",
   "description" : "2020 г, Vermeer (Zen 3), сокет AM4, 8 ядер, 16 потоков, частота 4.7/3.8 ГГц, кэш 4 МБ + 32 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 105W, WOF (в коробке, без кулера)",
   "coreCount" : 8,
   "threadCount" : 16,
   "maxFrequencyGHz" : 4.7
 }, {
+  "name" : "AMD Ryzen 7 5800X3D",
+  "url" : "https://catalog.onliner.by/cpu/amd/ryzen75800x3d",
+  "price" : "1848.14",
+  "description" : "2022 г, Vermeer (Zen 3), сокет AM4, 8 ядер, 16 потоков, частота 4.5/3.4 ГГц, кэш 4 МБ + 96 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 105W, OEM (без коробки, без кулера)",
+  "coreCount" : 8,
+  "threadCount" : 16,
+  "maxFrequencyGHz" : 4.5
+}, {
+  "name" : "AMD Ryzen 7 5800X3D (WOF)",
+  "url" : "https://catalog.onliner.by/cpu/amd/100100000651wof",
+  "price" : "1890.00",
+  "description" : "2022 г, Vermeer (Zen 3), сокет AM4, 8 ядер, 16 потоков, частота 4.5/3.4 ГГц, кэш 4 МБ + 96 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 105W, WOF (в коробке, без кулера)",
+  "coreCount" : 8,
+  "threadCount" : 16,
+  "maxFrequencyGHz" : 4.5
+}, {
   "name" : "AMD Ryzen 7 5800XT (BOX)",
   "url" : "https://catalog.onliner.by/cpu/amd/100100001582box",
-  "price" : "1248.00",
+  "price" : "1899.00",
   "description" : "2024 г, Vermeer (Zen 3), сокет AM4, 8 ядер, 16 потоков, частота 4.8/3.8 ГГц, кэш 4 МБ + 32 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 105W, BOX (в цветной коробке, с кулером)",
   "coreCount" : 8,
   "threadCount" : 16,
   "maxFrequencyGHz" : 4.8
 }, {
-  "name" : "AMD Ryzen 7 Pro 5750G",
-  "url" : "https://catalog.onliner.by/cpu/amd/100000000254",
-  "price" : "788.53",
-  "description" : "2021 г, Cezanne (Zen 3), сокет AM4, 8 ядер, 16 потоков, частота 4.6/3.8 ГГц, кэш 4 МБ + 16 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
+  "name" : "AMD Ryzen 7 PRO 4750G",
+  "url" : "https://catalog.onliner.by/cpu/amd/rzn7pro4750g",
+  "price" : "926.09",
+  "description" : "2020 г, Renoir (Zen 2), сокет AM4, 8 ядер, 16 потоков, частота 4.4/3.6 ГГц, кэш 4 МБ + 8 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
+  "coreCount" : 8,
+  "threadCount" : 16,
+  "maxFrequencyGHz" : 4.4
+}, {
+  "name" : "AMD Ryzen 7 Pro 5755G",
+  "url" : "https://catalog.onliner.by/cpu/amd/100000001748",
+  "price" : "632.46",
+  "description" : "2024 г, Cezanne (Zen 3), сокет AM4, 8 ядер, 16 потоков, частота 4.6/3.8 ГГц, кэш 4 МБ + 16 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
   "coreCount" : 8,
   "threadCount" : 16,
   "maxFrequencyGHz" : 4.6
 }, {
   "name" : "AMD Ryzen 9 3900",
   "url" : "https://catalog.onliner.by/cpu/amd/rzn93900",
-  "price" : "763.00",
+  "price" : "832.00",
   "description" : "2019 г, Matisse (Zen 2), сокет AM4, 12 ядер, 24 потока, частота 4.3/3.1 ГГц, кэш 6 МБ + 64 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 65W, OEM (без коробки, без кулера)",
   "coreCount" : 12,
   "threadCount" : 24,
@@ -580,7 +581,7 @@
 }, {
   "name" : "AMD Ryzen 9 3950X",
   "url" : "https://catalog.onliner.by/cpu/amd/rzn93950x",
-  "price" : "1798.30",
+  "price" : "1971.97",
   "description" : "2019 г, Matisse (Zen 2), сокет AM4, 16 ядер, 32 потока, частота 4.7/3.5 ГГц, кэш 8 МБ + 64 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 105W, OEM (без коробки, без кулера)",
   "coreCount" : 16,
   "threadCount" : 32,
@@ -588,7 +589,7 @@
 }, {
   "name" : "AMD Ryzen 9 5900X",
   "url" : "https://catalog.onliner.by/cpu/amd/rzn95900x",
-  "price" : "1690.99",
+  "price" : "1623.36",
   "description" : "2020 г, Vermeer (Zen 3), сокет AM4, 12 ядер, 24 потока, частота 4.8/3.7 ГГц, кэш 6 МБ + 64 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 105W, OEM (без коробки, без кулера)",
   "coreCount" : 12,
   "threadCount" : 24,
@@ -596,7 +597,7 @@
 }, {
   "name" : "AMD Ryzen 9 5900XT",
   "url" : "https://catalog.onliner.by/cpu/amd/100000001581",
-  "price" : "2197.00",
+  "price" : "1798.00",
   "description" : "2024 г, Vermeer (Zen 3), сокет AM4, 16 ядер, 32 потока, частота 4.8/3.3 ГГц, кэш 8 МБ + 64 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 105W, OEM (без коробки, без кулера)",
   "coreCount" : 16,
   "threadCount" : 32,
@@ -604,7 +605,7 @@
 }, {
   "name" : "AMD Ryzen 9 5900XT (WOF)",
   "url" : "https://catalog.onliner.by/cpu/amd/100100001581wof",
-  "price" : "2305.00",
+  "price" : "1999.00",
   "description" : "2024 г, Vermeer (Zen 3), сокет AM4, 16 ядер, 32 потока, частота 4.8/3.3 ГГц, кэш 8 МБ + 64 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 105W, WOF (в коробке, без кулера)",
   "coreCount" : 16,
   "threadCount" : 32,
@@ -612,7 +613,7 @@
 }, {
   "name" : "AMD Ryzen 9 5950X",
   "url" : "https://catalog.onliner.by/cpu/amd/rzn95950x",
-  "price" : "1332.92",
+  "price" : "1240.10",
   "description" : "2020 г, Vermeer (Zen 3), сокет AM4, 16 ядер, 32 потока, частота 4.9/3.4 ГГц, кэш 8 МБ + 64 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 105W, OEM (без коробки, без кулера)",
   "coreCount" : 16,
   "threadCount" : 32,
@@ -620,7 +621,7 @@
 }, {
   "name" : "AMD Ryzen 9 5950X (WOF)",
   "url" : "https://catalog.onliner.by/cpu/amd/rzn95950xb",
-  "price" : "1699.00",
+  "price" : "1489.41",
   "description" : "2020 г, Vermeer (Zen 3), сокет AM4, 16 ядер, 32 потока, частота 4.9/3.4 ГГц, кэш 8 МБ + 64 МБ, техпроцесс 7 нм, поддержка DDR4, TDP 105W, WOF (в коробке, без кулера)",
   "coreCount" : 16,
   "threadCount" : 32,
