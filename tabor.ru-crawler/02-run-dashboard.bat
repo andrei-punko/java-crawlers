@@ -27,7 +27,7 @@ start /b powershell -NoProfile -WindowStyle Hidden -Command "Start-Sleep -Second
 echo Starting dashboard ^(Ctrl+C to stop^). Do not kill all java.exe — that restarts Cursor's Java LS.
 java -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 ^
   -cp "%JAR%" ^
-  by.andd3dfx.tabor.dashboard.TaborDashboardServer ^
+  by.andd3dfx.tabor.DashboardServer ^
   --profiles profiles.json ^
   --photos photos ^
   --hidden hidden.json ^

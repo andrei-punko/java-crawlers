@@ -1,4 +1,4 @@
-package by.andd3dfx.tabor.dashboard;
+package by.andd3dfx.tabor;
 
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
@@ -26,7 +26,7 @@ import java.util.concurrent.Executors;
  * Local dashboard for browsing {@code profiles.json} and {@code photos/}.
  * Hidden / favorite profile ids are persisted in {@code hidden.json} / {@code favorites.json}.
  */
-public class TaborDashboardServer {
+public class DashboardServer {
 
     private static final ObjectMapper MAPPER = new ObjectMapper();
     private static final Map<String, String> CONTENT_TYPES = Map.of(
@@ -47,7 +47,7 @@ public class TaborDashboardServer {
     private final Path favoritesPath;
     private final int port;
 
-    public TaborDashboardServer(Path profilesPath, Path photosDir, Path hiddenPath, Path favoritesPath, int port) {
+    public DashboardServer(Path profilesPath, Path photosDir, Path hiddenPath, Path favoritesPath, int port) {
         this.profilesPath = profilesPath.toAbsolutePath().normalize();
         this.photosDir = photosDir.toAbsolutePath().normalize();
         this.hiddenPath = hiddenPath.toAbsolutePath().normalize();
@@ -86,7 +86,7 @@ public class TaborDashboardServer {
             favorites = parent != null ? parent.resolve("favorites.json") : Path.of("favorites.json");
         }
 
-        new TaborDashboardServer(profiles, photos, hidden, favorites, port).start();
+        new DashboardServer(profiles, photos, hidden, favorites, port).start();
     }
 
     public void start() throws IOException {
@@ -127,7 +127,7 @@ public class TaborDashboardServer {
             path = "/index.html";
         }
         String resource = "dashboard" + path;
-        try (InputStream in = TaborDashboardServer.class.getClassLoader().getResourceAsStream(resource)) {
+        try (InputStream in = DashboardServer.class.getClassLoader().getResourceAsStream(resource)) {
             if (in == null) {
                 send(exchange, 404, "text/plain; charset=UTF-8", "Not Found");
                 return;

@@ -10,7 +10,7 @@
 | `TaborRuWebCrawler` | Обход поиска и разбор анкет (наследник `crawler-engine`) |
 | `ProfileData` | DTO профиля |
 | `PhotoDownloader` | Скачивание cover-фото в `photos/{id}.ext` |
-| `TaborDashboardServer` | Локальный HTTP-сервер + UI из `resources/dashboard/` |
+| `DashboardServer` | Локальный HTTP-сервер + UI из `resources/dashboard/` |
 
 Артефакт сборки: fat-jar  
 `target/tabor.ru-crawler-1.0-SNAPSHOT-jar-with-dependencies.jar`.
