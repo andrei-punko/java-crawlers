@@ -7,6 +7,7 @@ import com.fasterxml.jackson.databind.node.ObjectNode;
 import com.sun.net.httpserver.Headers;
 import com.sun.net.httpserver.HttpExchange;
 import com.sun.net.httpserver.HttpServer;
+import lombok.extern.slf4j.Slf4j;
 
 import java.io.IOException;
 import java.io.InputStream;
@@ -26,6 +27,7 @@ import java.util.concurrent.Executors;
  * Local dashboard for browsing {@code profiles.json} and {@code photos/}.
  * Hidden / favorite profile ids are persisted in {@code hidden.json} / {@code favorites.json}.
  */
+@Slf4j
 public class DashboardServer {
 
     private static final ObjectMapper MAPPER = new ObjectMapper();
@@ -110,11 +112,11 @@ public class DashboardServer {
         server.setExecutor(Executors.newCachedThreadPool());
         server.start();
 
-        System.out.println("Tabor dashboard: http://localhost:" + port);
-        System.out.println("  profiles:  " + profilesPath);
-        System.out.println("  photos:    " + photosDir);
-        System.out.println("  hidden:    " + hiddenPath);
-        System.out.println("  favorites: " + favoritesPath);
+        log.info("Tabor dashboard: http://localhost:{}", port);
+        log.info("  profiles:  {}", profilesPath);
+        log.info("  photos:    {}", photosDir);
+        log.info("  hidden:    {}", hiddenPath);
+        log.info("  favorites: {}", favoritesPath);
     }
 
     private void handleRoot(HttpExchange exchange) throws IOException {
