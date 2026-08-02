@@ -353,9 +353,8 @@ public class TaborRuWebCrawler extends WebCrawler<ProfileData> {
         String purpose = StringUtils.trimToNull(profile.getPurpose());
         if (purpose == null
                 || !purpose.toLowerCase().contains(REQUIRED_PURPOSE_SUBSTRING.toLowerCase())) {
-            return purpose == null
-                    ? "purpose missing (need «" + REQUIRED_PURPOSE_SUBSTRING + "»)"
-                    : "purpose without «" + REQUIRED_PURPOSE_SUBSTRING + "» (" + purpose + ")";
+            // Stable key (no actual purpose text) so rejection stats stay one log line.
+            return "purpose without «" + REQUIRED_PURPOSE_SUBSTRING + "»";
         }
         String maritalStatus = StringUtils.trimToNull(profile.getMaritalStatus());
         if (maritalStatus != null) {

@@ -162,7 +162,9 @@ public class TaborRuWebCrawlerTest {
         assertThat(crawler.rejectionReason(okProfile().weight("85 кг.").build()))
                 .isEqualTo("weight is too high (max 80 кг)");
         assertThat(crawler.rejectionReason(okProfile().purpose("дружба и общение").build()))
-                .isEqualTo("purpose without «создание семьи» (дружба и общение)");
+                .isEqualTo("purpose without «создание семьи»");
+        assertThat(crawler.rejectionReason(okProfile().purpose(null).build()))
+                .isEqualTo("purpose without «создание семьи»");
         assertThat(crawler.matchesSearchCriteria(okProfile().education("среднее").build())).isFalse();
         assertThat(crawler.matchesSearchCriteria(okProfile().education("высшее").build())).isTrue();
         assertThat(crawler.matchesSearchCriteria(okProfile().age(24).build())).isFalse();
