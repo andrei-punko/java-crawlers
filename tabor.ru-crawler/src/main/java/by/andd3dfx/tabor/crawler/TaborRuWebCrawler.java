@@ -31,8 +31,11 @@ public class TaborRuWebCrawler extends WebCrawler<ProfileData> {
     public static final int COUNTRY_ID = 248;
     /** Profiles with weight above this (kg) are excluded when weight is present. */
     public static final int MAX_WEIGHT_KG = 80;
-    /** «Цель знакомства» must contain this (case-insensitive). */
-    public static final String REQUIRED_PURPOSE_SUBSTRING = "создание семьи";
+    /** «Цель знакомства» must contain at least one of these (case-insensitive). */
+    public static final Set<String> REQUIRED_PURPOSE_SUBSTRINGS = Set.of(
+            "создание семьи",
+            "дружба и общение"
+    );
     /** «Дети» values that exclude a profile after the detail page is parsed. */
     public static final Set<String> EXCLUDED_CHILDREN = Set.of(
             "есть, живем вместе",
@@ -351,10 +354,9 @@ public class TaborRuWebCrawler extends WebCrawler<ProfileData> {
             return "weight is too high (max " + MAX_WEIGHT_KG + " кг)";
         }
         String purpose = StringUtils.trimToNull(profile.getPurpose());
-        if (purpose == null
-                || !purpose.toLowerCase().contains(REQUIRED_PURPOSE_SUBSTRING.toLowerCase())) {
+        if (purpose == null || !containsAnyRequiredPurpose(purpose)) {
             // Stable key (no actual purpose text) so rejection stats stay one log line.
-            return "purpose without «" + REQUIRED_PURPOSE_SUBSTRING + "»";
+            return "purpose without «создание семьи» / «дружба и общение»";
         }
         String maritalStatus = StringUtils.trimToNull(profile.getMaritalStatus());
         if (maritalStatus != null) {
@@ -422,5 +424,15 @@ public class TaborRuWebCrawler extends WebCrawler<ProfileData> {
         }
 
         return null;
+    }
+
+    private static boolean containsAnyRequiredPurpose(String purpose) {
+        String lower = purpose.toLowerCase();
+        for (String required : REQUIRED_PURPOSE_SUBSTRINGS) {
+            if (lower.contains(required.toLowerCase())) {
+                return true;
+            }
+        }
+        return false;
     }
 }

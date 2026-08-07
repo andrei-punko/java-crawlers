@@ -128,6 +128,9 @@ public class TaborRuWebCrawlerTest {
                 .build())).isTrue();
         assertThat(crawler.matchesSearchCriteria(okProfile().children("нет").build())).isTrue();
         assertThat(crawler.matchesSearchCriteria(okProfile()
+                .purpose("дружба и общение")
+                .build())).isTrue();
+        assertThat(crawler.matchesSearchCriteria(okProfile()
                 .purpose("любовь и отношения")
                 .build())).isFalse();
         assertThat(crawler.matchesSearchCriteria(ProfileData.builder()
@@ -161,10 +164,10 @@ public class TaborRuWebCrawlerTest {
                 .isEqualTo("education: среднее");
         assertThat(crawler.rejectionReason(okProfile().weight("85 кг.").build()))
                 .isEqualTo("weight is too high (max 80 кг)");
-        assertThat(crawler.rejectionReason(okProfile().purpose("дружба и общение").build()))
-                .isEqualTo("purpose without «создание семьи»");
+        assertThat(crawler.rejectionReason(okProfile().purpose("любовь и отношения").build()))
+                .isEqualTo("purpose without «создание семьи» / «дружба и общение»");
         assertThat(crawler.rejectionReason(okProfile().purpose(null).build()))
-                .isEqualTo("purpose without «создание семьи»");
+                .isEqualTo("purpose without «создание семьи» / «дружба и общение»");
         assertThat(crawler.matchesSearchCriteria(okProfile().education("среднее").build())).isFalse();
         assertThat(crawler.matchesSearchCriteria(okProfile().education("высшее").build())).isTrue();
         assertThat(crawler.matchesSearchCriteria(okProfile().age(24).build())).isFalse();
