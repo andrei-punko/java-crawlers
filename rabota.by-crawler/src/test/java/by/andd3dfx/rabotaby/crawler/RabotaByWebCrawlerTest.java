@@ -7,22 +7,23 @@ import static org.assertj.core.api.Assertions.assertThat;
 
 public class RabotaByWebCrawlerTest {
 
-    private static final int RECORDS_PER_PAGE = 20;
+    private static final int RECORDS_PER_PAGE = 50;
 
     @Test
     public void singleSearch() {
         var crawler = new RabotaByWebCrawler();
-        var pageUrl = crawler.buildStartingSearchUrl("java");
+        var pageUrl = crawler.buildStartingSearchUrl("python");
         var result = crawler.singleSearch(pageUrl, 200);
 
         var nextUrl = result.nextPageUrl();
         assertThat(nextUrl).startsWith(
-                "http://rabota.by/search/vacancy?area=1002&text=java&page=1");
+                "http://rabota.by/search/vacancy?area=1002&text=python&page=1");
+        assertThat(nextUrl).contains("items_on_page=50");
         assertThat(nextUrl)
                 .containsPattern("(search_session_id|searchSessionId)=");
         assertThat(nextUrl).endsWith("&hhtmFrom=vacancy_search_list");
         assertThat(result.dataItems().size())
-                .as("At least 20 items expected")
+                .as("At least 50 items expected")
                 .isGreaterThanOrEqualTo(RECORDS_PER_PAGE);
     }
 
